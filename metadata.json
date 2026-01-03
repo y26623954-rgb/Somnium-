@@ -1,0 +1,7 @@
+{
+  "name": "Somnium - Hypnagogic Guide",
+  "description": "A voice-activated AI guide designed to help you reach the hypnagogic state through generative soundscapes and guided drift.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
